@@ -2,31 +2,43 @@
 
 > Quelle: Weisungen der Bundeskanzlei zur Schreibung und zu Formulierungen in den
 > deutschsprachigen amtlichen Texten des Bundes, 2. Aufl. 2013 (korr. 2015).
+> Abschnitt 7.2 (Rz. 711–719): Anpassung der BK vom 22. Februar 2024 zu den neuen
+> Verweisregeln für AS und BBl ab 1. Januar 2021 («Zitierregeln für Verweise auf Fundstellen in AS und BBl»).
 > Randziffern (Rz.) entsprechen der Originalpaginierung.
 
 ## Inhaltsverzeichnis
-- [2 Satz- und Schriftzeichen](#2-satz-und-schriftzeichen)
+- [2 Satz- und Schriftzeichen](#2-satz--und-schriftzeichen)
 - [2.2 Umlaute Ä, Ö, Ü](#22-umlaute-%c3%a4-%c3%b6-%c3%bc)
 - [2.3 Verwechselbare Ziffern und Buchstaben](#23-verwechselbare-ziffern-und-buchstaben)
 - [2.4 Worttrennung am Zeilenende](#24-worttrennung-am-zeilenende)
 - [3 Behördenbezeichnungen, Eigennamen, Abkürzungen](#3-beh%c3%b6rdenbezeichnungen-eigennamen-abk%c3%bcrzungen)
-- [3.1 Gross- und Kleinschreibung, Getrennt- und Zusammenschreibung](#31-gross-und-kleinschreibung-getrennt-und-zusammenschreibung)
-- [3.3 Behördennamen](#33-beh%c3%b6rdennamen)
-- [3.4.1 Staaten- und Ländernamen](#341-staaten-und-l%c3%a4ndernamen)
-- [3.4.2 Kantonsnamen](#342-kantonsnamen)
-- [3.4.3 Orts- und Gewässernamen](#343-orts-und-gew%c3%a4ssernamen)
+- [3.1 Gross- und Kleinschreibung, Getrennt- und Zusammenschreibung](#31-gross--und-kleinschreibung-getrennt--und-zusammenschreibung)
 - [3.5 Verwendung von Funktionsbezeichnungen und Anreden](#35-verwendung-von-funktionsbezeichnungen-und-anreden)
-- [3.6 Abkürzungen](#36-abk%c3%bcrzungen)
-- [4 Zahlen und Daten](#4-zahlen-und-daten)
-- [4.1 Zahlen im Text](#41-zahlen-im-text)
-- [4.2 Geldbeträge](#42-geldbetr%c3%a4ge)
-- [4.3 Datum und Zeit](#43-datum-und-zeit)
-- [4.4 Telefon- und Faxnummern, Kontoverbindungen](#44-telefon-und-faxnummern-kontoverbindungen)
-- [5 Formulierungen und Sprachgebrauch](#5-formulierungen-und-sprachgebrauch)
-- [5.1 Paarformen und geschlechtsneutrale Bezeichnungen](#51-paarformen-und-geschlechtsneutrale-bezeichnungen)
-- [5.2 Sprachlicher Ausdruck](#52-sprachlicher-ausdruck)
-- [5.3 Textgliederung](#53-textgliederung)
-- [6 Hinweise zur Gestaltung von Texten](#6-hinweise-zur-gestaltung-von-texten)
+- [3.6 Helvetismen](#36-helvetismen)
+- [4 Abkürzungen](#4-abk%c3%bcrzungen)
+- [5 Zahlen und Ziffern](#5-zahlen-und-ziffern)
+- [5.1.1 Zahlen in Worten oder in Ziffern schreiben?](#511-zahlen-in-worten-oder-in-ziffern-schreiben)
+- [5.1.2 Schreibweise von Zahlen in Ziffern](#512-schreibweise-von-zahlen-in-ziffern)
+- [5.1.3 Dezimal-, Bruch- und Ordinalzahlen](#513-dezimal--bruch--und-ordinalzahlen)
+- [5.2 Telefon- und Faxnummern](#52-telefon--und-faxnummern)
+- [5.3 Zeitangaben](#53-zeitangaben)
+- [5.3.1 Jahreszahlen](#531-jahreszahlen)
+- [5.3.2 Monatsnamen](#532-monatsnamen)
+- [5.3.3 Wochentage](#533-wochentage)
+- [5.3.4 Stunden, Minuten und Sekunden](#534-stunden-minuten-und-sekunden)
+- [5.3.5 Uhrzeit](#535-uhrzeit)
+- [5.3.6 Datum](#536-datum)
+- [5.4 Geldbeträge](#54-geldbetr%c3%a4ge)
+- [5.5 Masseinheiten](#55-masseinheiten)
+- [5.6 Prozent % und Promille ‰](#56-prozent--und-promille-)
+- [6.1 Kapitelnummerierung und -gliederung](#61-kapitelnummerierung-und--gliederung)
+- [6.2 Aufzählungen](#62-aufz%c3%a4hlungen)
+- [6.3 Hervorhebungen](#63-hervorhebungen)
+- [7.1 Fussnoten](#71-fussnoten)
+- [7.2 Verweise auf die Veröffentlichungen in der AS, der SR, dem BBl und der Amtlichen Sammlung der BGE](#72-verweise-auf-die-ver%c3%b6ffentlichungen-in-der-as-der-sr-dem-bbl-und-der-amtlichen-sammlung-der-bge)
+- [7.3 Verweise auf Erlassbestimmungen](#73-verweise-auf-erlassbestimmungen)
+- [7.5 Verweise auf andere Textsorten](#75-verweise-auf-andere-textsorten)
+- [7.6 Literaturhinweise](#76-literaturhinweise)
 
 ---
 
@@ -202,12 +214,12 @@
 
 ### §Rz.244 — Aussenverweise in Fussnoten, nicht in Klammern
 **Regel:** Aussenverweise (externe Verweise) sollen möglichst nicht in Klammern, sondern in Fussnoten untergebracht werden.
-✅ Der Bundesrat teilt diese Auffassung nicht.¹ [Fussnote: ¹ Vgl. Botschaft vom 5. Mai 1973, BBl 1973 I 1398.]
-❌ Der Bundesrat teilt diese Auffassung nicht (vgl. Botschaft vom 5. Mai 1973, BBl 1973 I 1398).
+✅ Der Bundesrat teilt diese Auffassung nicht.¹ [Fussnote: ¹ Vgl. Botschaft vom 5. Mai 1973, BBl **1973** I 1398.]
+❌ Der Bundesrat teilt diese Auffassung nicht (vgl. Botschaft vom 5. Mai 1973, BBl *1973* I 1398).
 
 ### §Rz.246 — Eckige Klammern in runden Klammern
 **Regel:** Eckige Klammern werden verwendet, wenn innerhalb einer Bemerkung in runden Klammern weitere Hinweise erforderlich sind.
-✅ … zurück (der Bundesrat teilt diese Auffassung nicht [vgl. BBl 1973 I 1398]).
+✅ … zurück (der Bundesrat teilt diese Auffassung nicht [vgl. BBl *1973* I 1398]).
 
 ### §Rz.247 — Eckige Klammern für Redaktionsbemerkungen
 **Regel:** Eckige Klammern kennzeichnen Redaktionsbemerkungen, insbesondere Auslassungen in Zitaten in Verbindung mit Auslassungspunkten (→ Rz. 214).
@@ -1090,9 +1102,9 @@
 
 ### §Rz.704 — Schlusspunkt in Fussnoten
 **Regel:** Fussnoten mit vollständigen Sätzen sowie längere, aus mehreren Teilelementen bestehende Fussnoten werden mit einem Punkt abgeschlossen. Reine Verweise auf SR, AS, BBl und BGE enden ohne Punkt.
-✅ Änderung vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2691). [vollständiger Satz → Punkt]
-✅ SR 910.12 [reiner Verweis → kein Punkt]
-❌ SR 910.12. [Punkt bei reinem Verweis unzulässig]
+✅ Änderung vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS **2004** 2691). [vollständiger Satz → Punkt]
+✅ SR **910.12** [reiner Verweis → kein Punkt]
+❌ SR **910.12**. [Punkt bei reinem Verweis unzulässig]
 
 ### §Rz.705 — Einheitlichkeit: keine Vermischung von Fussnoten und Klammerverweisen
 **Regel:** Fussnoten müssen innerhalb eines Textes einheitlich verwendet werden. Es ist unzulässig, abwechselnd Fussnoten und Klammerverweise im Fliesstext für Verweise zu verwenden.
@@ -1115,45 +1127,85 @@
 ✅ Verordnung vom 19. November 2003¹² über die Militärdienstpflicht (MDV) [nach Datum]
 ✅ nach dem UVG¹⁵ [ohne Datum → nach Kurztitel]
 
-## 7.2 Verweise auf die amtlichen Veröffentlichungen AS, SR, BBl, BGE
+## 7.2 Verweise auf die Veröffentlichungen in der AS, der SR, dem BBl und der Amtlichen Sammlung der BGE
 
-### §Rz.711/712 — Fett- und Kursivschreibung in Verweisen
-**Regel:** In Fussnoten wird fett gesetzt: die Jahreszahl bei Verweisen auf BBl und AS; die Referenzzahl bei Verweisen auf SR und BGE. Im Fliesstext (in Klammern) tritt Kursivschreibung an die Stelle der Fettschreibung.
-✅ [Fussnote] BBl **1995** V 1234 / AS **1991** 385 / SR **281.1** / BGE **123** III 129
-✅ [Fliesstext] (*BBl 1995 V 1234*) / (*SR 281.1*) / (*BGE 123 III 129*)
-❌ [Fussnote] BBl 1995 V 1234 [keine Fettschreibung]
-❌ [Fliesstext] (**BBl 1995 V 1234**) [Fett statt Kursiv im Fliesstext]
+> Stand: Rz. 711–719 gemäss Anpassung der BK vom 22. Februar 2024 (neue Verweisregeln für AS und BBl ab 1. Januar 2021). Rz. 720 und 721 gemäss 2. Auflage.
+> Ab Jahrgang 2021 folgt in AS und BBl auf die Jahreszahl eine Ordnungsnummer (Nummer der Publikation), keine Seitenzahl. Bei Veröffentlichungen bis Ende 2020 steht an dieser Stelle die erste Seite der Publikation.
+> Die Beispiele in Rz. 713–720 zeigen die Fussnotenform (→ §Rz.711). In Klammerverweisen im Fliesstext gilt Kursiv statt Fett (→ §Rz.712).
 
-### §Rz.713/714/715 — Interpunktion zwischen Verweiselementen
-**Regel:** Zwischen den Jahres-, Referenz-, Band- und Seitenzahlen steht kein Satzzeichen. Verweise auf verschiedene Jahre der gleichen Sammlung (AS bzw. BBl) werden durch ein Komma abgetrennt; zwei Seitenzahlen desselben Jahrgangs werden nur durch ein Leerzeichen getrennt. BGE-Entscheide: verschiedene Jahrgänge oder Teilbände werden durch Strichpunkt, verschiedene Urteile im gleichen Teilband durch Komma getrennt. Verweise auf verschiedene Sammlungen werden durch Strichpunkt voneinander abgehoben.
-✅ AS 2012 4555 [kein Satzzeichen zwischen Jahrgang und Seite]
-✅ AS 1999 2013, 2000 2712 [verschiedene Jahre → Komma]
-✅ BBl 2012 9531 9545 [zwei Seiten gleicher Jahrgang → Leerzeichen]
-✅ BGE 123 I 268; 128 I 1 [verschiedene Bände → Strichpunkt]
-✅ BGE 123 I 268, 289 [verschiedene Urteile gleicher Band → Komma]
-✅ SR 120.2; AS 2001 1829 [verschiedene Sammlungen → Strichpunkt]
-❌ AS 2012, 4555 [Komma zwischen Jahrgang und Seite]
+### §Rz.711 — Fettschreibung in Fussnoten
+**Regel:** In Fussnoten (→ 7.1) wird in Verweisen auf AS und BBl die Jahreszahl fett geschrieben, in Verweisen auf SR (→ §Rz.606) und BGE die Referenzzahl. Fett ist nur dieses Element, nicht der ganze Verweis.
+✅ AS **1991** 385 / AS **2021** 15 / BBl **1995** V 1234 / BBl **2021** 3
+✅ SR **281.1** / BGE **123** III 129
+❌ AS 2021 15 [Jahreszahl in der Fussnote nicht fett]
+❌ **BBl 2021 3** [ganzer Verweis fett statt nur Jahreszahl]
 
-### §Rz.717 — Seitenzahlen ohne «S.»
-**Regel:** In Verweisen auf BBl, AS und BGE werden Seitenzahlen ohne die Abkürzung «S.» angeführt.
-✅ BBl 2002 535 / AS 2006 2197 / BGE 123 III 129
-❌ BBl 2002 S. 535 [«S.» unzulässig]
+### §Rz.712 — Kursivschreibung im Fliesstext
+**Regel:** In Klammerverweisen im Fliesstext tritt Kursivschreibung (→ §Rz.623) an die Stelle der Fettschreibung. Kursiv ist nur das Element, das in Fussnoten fett stünde. Dies gilt auch für die Beispiele in Rz. 713–720.
+✅ (AS *1991* 385) / (AS *2021* 15) / (BBl *1995* V 1234) / (BBl *2021* 3) / (SR *281.1*) / (BGE *123* III 129)
+❌ (BBl **2021** 3) [Fett statt Kursiv im Fliesstext]
+❌ (*BBl 2021 3*) [ganzer Verweis kursiv statt nur Jahreszahl]
 
-### §Rz.718 — Nur erste Seite angeben; kein «ff.»
-**Regel:** In Verweisen auf BBl, AS und BGE wird nur die erste Seite des betreffenden Textes angegeben. Die Angabe «ff.» ist unzulässig. Soll auf bestimmte Seiten eines mehrseitigen BBl-Textes verwiesen werden, so werden diese nach der ersten Seite, durch Komma abgetrennt, mit dem Wort «hier» gekennzeichnet.
-✅ BBl 2002 535 [nur erste Seite]
-✅ BBl 2002 535, hier 547 / BBl 2002 535, hier 547 und 549 / BBl 2002 535, hier 547–549
-❌ BBl 2002 535 ff. [«ff.» unzulässig]
+### §Rz.713 — Kein Satzzeichen zwischen den Elementen eines Verweises
+**Regel:** Zwischen Kurzwort (AS, SR, BBl, BGE), Jahreszahl, Referenzzahl, Bandzahl und Ordnungsnummer (bis Ende 2020: erste Seite der Publikation) steht kein Satzzeichen, sondern ein Leerzeichen (→ Rz. 250).
+✅ AS **2012** 4555 / AS **2021** 15 / BBl **1999** 653 / BBl **2021** 3 / BGE **123** III 129
+❌ AS **2021**, 15 [Komma zwischen Jahreszahl und Ordnungsnummer]
+
+### §Rz.714 — Mehrere Verweise auf dieselbe Sammlung bzw. auf das BBl
+**Regel:** (1) Zwischen Verweisen auf verschiedene Jahrgänge der AS oder des BBl steht ein Strichpunkt. (2) Zwischen mehreren Ordnungsnummern (bis Ende 2020: mehreren ersten Seiten) desselben Jahrgangs steht ein Komma. (3) BGE: Bei verschiedenen Jahrgängen oder verschiedenen Teilbänden steht ein Strichpunkt, zwischen verschiedenen Urteilen im gleichen Teilband ein Komma. (1) und (2) gelten auch für Verweise auf Veröffentlichungen vor 2021. In den Beispielen steht das Kurzwort nur am Anfang der Verweisgruppe.
+✅ AS **2020** 2737; **2021** 15
+✅ BBl **1986** II 633; **2020** 1211; **2021** 3
+✅ AS **2020** 2737, 3549, 3699; **2021** 15, 47
+✅ BBl **1994** IV 40, V 946 [gleicher Jahrgang, verschiedene Bände → Komma]
+✅ BBl **2020** 1211, 2253; **2021** 3, 197
+✅ BGE **123** I 268; **128** I 1 / BGE **123** I 268; **123** III 120 [Strichpunkt]
+✅ BGE **123** I 268, 289 [gleicher Teilband → Komma]
+❌ AS **2020** 2737, **2021** 15 [verschiedene Jahrgänge → Strichpunkt; Komma war die Regel der 2. Aufl.]
+❌ BBl **2020** 1211 2253 [gleicher Jahrgang → Komma; Leerzeichen war die Regel der 2. Aufl.]
+
+### §Rz.715 — Verweise auf verschiedene Sammlungen
+**Regel:** Zwischen Verweisen auf Veröffentlichungen in verschiedenen Sammlungen und im BBl steht ein Strichpunkt.
+✅ SR **120.1**; AS **2001** 1829; BBl **2021** 197
+❌ SR **120.1**, AS **2001** 1829 [verschiedene Sammlungen → Strichpunkt]
+
+### §Rz.716 — Bandzahlen und Jahrgänge
+**Regel:** (1) In Verweisen auf BGE und auf das BBl bis Jahrgang 1997 wird die Bandzahl mit römischen Ziffern angegeben. (2) Verweise auf das BBl ab Jahrgang 1998 und auf die AS ab 1948 enthalten keine Bandzahl. (3) In Verweisen auf die AS wird ab 1948 der Jahrgang angegeben; für frühere Bände steht anstelle des Jahrgangs die Bandzahl: arabische Ziffern für die neue Folge, römische Ziffern für die alte Folge.
+✅ BGE **123** III 129 / BBl **1996** II 335
+✅ AS **2006** 2197 / AS **2021** 15 / BBl **2003** 4063 / BBl **2021** 3
+✅ AS **1948** 1045 / AS **2** 684 [neue Folge] / AS **III** 404 [alte Folge]
+❌ BBl **2003** II 4063 [ab 1998 keine Bandzahl]
+
+### §Rz.717 — Ordnungsnummer bzw. erste Seite ohne «S.»
+**Regel:** In Verweisen auf AS und BBl folgt auf die Jahreszahl (AS vor 1948: Bandzahl → §Rz.716) die Ordnungsnummer (bei Veröffentlichungen bis Ende 2020: die erste Seite der Publikation; beim BBl bis 1997 steht die Bandzahl dazwischen → §Rz.716), jeweils ohne die Abkürzung «S.». In Verweisen auf BGE wird die erste Seite des Entscheids ohne «S.» angegeben; für Seitenangaben zu Erwägungen gilt §Rz.720.
+✅ AS **2006** 2197 / AS **2021** 15 / BBl **2002** 535 / BBl **2021** 3 / BGE **123** III 129
+❌ BBl **2021** S. 3 [«S.» vor der Ordnungsnummer unzulässig; «S.» bezeichnet nur eine bestimmte Seite nach der Ordnungsnummer → §Rz.719]
+❌ BBl **2002** S. 535 [«S.» vor der ersten Seite unzulässig]
+
+### §Rz.718 — Verweis auf einen ganzen Text: kein «ff.»
+**Regel:** Beim Verweis auf einen ganzen mehrseitigen Text in BBl oder AS wird nur die Ordnungsnummer (bis Ende 2020: die erste Seite der Publikation) angeführt. Die Angabe «ff.» ist unzulässig. Für BGE → §Rz.721.
+✅ AS **2006** 2197 / AS **2021** 15 / BBl **2002** 535 / BBl **2021** 3
+❌ BBl **2002** 535 ff. [«ff.» unzulässig]
+
+### §Rz.719 — Verweis auf bestimmte Seiten oder Ziffern eines BBl-Textes
+**Regel:** Wird auf eine bestimmte Seite eines mehrseitigen BBl-Textes verwiesen, so folgen nach der Ordnungsnummer (bis Ende 2020: nach der ersten Seite der Publikation) «S.» und die Seitenzahl. Mehrere Seiten oder Ziffern werden mit «und» oder «–» verbunden. Die Form mit «hier» (2. Aufl.) ist ersetzt.
+**Empfehlung:** Bei Texten, die mit Ziffern gegliedert sind (z. B. Botschaften, Berichte), wenn immer möglich und sinnvoll auf die Ziffer («Ziff.») statt auf die Seite verweisen. Eine formgerechte Seitenangabe statt einer Ziffernangabe ist kein Fehler (nicht als Fehler melden).
+✅ BBl **2021** 3 S. 27 und 31
+✅ BBl **2021** 3 Ziff. 4.5–4.7, 17 Ziff. 1.5 und 7.2, 21 S. 13 und 29 und 37–39, 36 S. 58
+✅ BBl **2002** 535 S. 547 [bis Ende 2020; aus dem Regeltext abgeleitet, kein Beispiel der BK]
+❌ BBl **2021** 3, hier 27 [verlangt ist «S.» nach der Ordnungsnummer: BBl **2021** 3 S. 27]
+❌ BBl **2002** 535, hier 547 [Form der 2. Aufl.; neu: BBl **2002** 535 S. 547]
 
 ### §Rz.720 — BGE-Erwägungen zitieren
 **Regel:** Auf einzelne Erwägungen von Bundesgerichtsentscheiden wird mit der ersten Seite des Entscheids sowie mit «E.» gefolgt von der Erwägungsnummer und in der Regel der Seitenzahl der betreffenden Erwägung verwiesen.
-✅ BGE 123 III 129 E. 3 S. 132
+✅ BGE **123** III 129 E. 3 S. 132
 
 ### §Rz.721 — Urteile des Bundesgerichts, die nicht in BGE publiziert sind
-**Regel:** Urteile des Bundesgerichts, die nicht (oder noch nicht) in BGE publiziert sind, werden wie folgt zitiert: «Urteil» + Dossiernummer + «vom» + Datum. Bei Verweisen auf einzelne Erwägungen wird «E.» + Nummer angehängt. Bei Urteilen, die in einer Fachzeitschrift publiziert sind, wird «in:» + Zeitschriftenangabe angehängt.
-✅ Urteil 9C_654/2007 vom 28. Januar 2008, zur Publikation vorgesehen [noch nicht erschienen]
-✅ Urteil 6B_214/2007 vom 13. November 2007 E. 5.10.3 [nicht in BGE]
-✅ Urteil 1P.440/2000 vom 1. Februar 2001, in: SJ 2001 I S. 221 [Fachzeitschrift]
+**Regel:** (1) Für Urteile, die in der Amtlichen Sammlung der Entscheidungen des Schweizerischen Bundesgerichts (BGE) publiziert sind, gelten die Regeln der Rz. 711–714, 716–718 und 720. Beim Verweis auf das ganze Urteil wird die erste Seite des Entscheids angegeben (→ §Rz.717); die Angabe «ff.» ist nach §Rz.721 in Verbindung mit §Rz.718 unzulässig; für einzelne Erwägungen gilt §Rz.720. (2) Andere Urteile werden mit «Urteil» oder «Urteil des Bundesgerichts» + Dossiernummer + «vom» + Datum zitiert: (a) BGE-Urteile, die im Zeitpunkt der Zitierung noch nicht in BGE erschienen sind, mit dem Zusatz «, zur Publikation vorgesehen»; (b) Urteile, die nicht in BGE enthalten sind, unabhängig davon, ob sie im Internet publiziert sind oder nicht; (c) Urteile, die in einer Fachzeitschrift publiziert worden sind, mit dem Zusatz «, in:» + Zeitschriftenangabe. Bei Verweisen auf einzelne Erwägungen wird «E.» + Nummer angehängt.
+✅ Urteil 9C_654/2007 vom 28. Januar 2008, zur Publikation vorgesehen [a: noch nicht in BGE erschienen]
+✅ Urteil des Bundesgerichts 9C_654/2007 vom 28. Januar 2008, zur Publikation vorgesehen [a: Variante]
+✅ Urteil 6B_214/2007 vom 13. November 2007 E. 5.10.3 [b: nicht in BGE]
+✅ Urteil 1P.440/2000 vom 1. Februar 2001, in: SJ 2001 I S. 221 [c: Fachzeitschrift]
+❌ BGE **123** III 129 ff. [«ff.» unzulässig: §Rz.721 in Verbindung mit §Rz.718]
 
 ## 7.3 Verweise auf Erlassbestimmungen
 
@@ -1184,7 +1236,7 @@
 **Regel:** (1) Erlassbestimmungen sind genau anzugeben; Formulierungen mit «ff.» sind zu vermeiden. (2) Auf Erlassbestimmungen ist von oben nach unten zu verweisen, beginnend mit der jeweils obersten Gliederungseinheit (→ §Rz.723). (3) Zwischen den einzelnen Bestandteilen eines Verweises stehen keine Satzzeichen, auch keine Kommas.
 ✅ nach den Artikeln 6–11 [nicht: nach den Artikeln 6 ff.]
 ✅ Artikel 5 Absatz 2 Buchstabe c Ziffer 5 [von oben nach unten, keine Satzzeichen]
-❌ nach den Artikeln 6 ff. [«ff.» unzulässig]
+❌ nach den Artikeln 6 ff. [«ff.» vermeiden; Erlassbestimmungen genau angeben]
 ❌ Buchstabe c Ziffer 5 von Absatz 2 des Artikels 5 [falsche Reihenfolge]
 ❌ Artikel 5, Absatz 2, Buchstabe c [Kommas unzulässig]
 
@@ -1247,11 +1299,17 @@
 
 ### §Rz.756 — Botschaften und Berichte zitieren
 **Regel:** Verweise auf Botschaften und Berichte folgen dem Muster: 1. «Botschaft» bzw. «Bericht», 2. Verabschiedungsdatum, 3. Thema. Bei Botschaften des Bundesrates ist der Zusatz «des Bundesrates» überflüssig. Bei Berichten ist die Urheberschaft immer anzugeben. Bei der ersten Erwähnung ist die Fundstelle im BBl anzugeben.
-✅ Botschaft vom 12. September 2001 zum Bundesgesetz über die Transplantation von Organen, Geweben und Zellen (BBl 2002 29)
+✅ Botschaft vom 12. September 2001¹ zum Bundesgesetz über die Transplantation von Organen, Geweben und Zellen [Fussnote: ¹ BBl **2002** 29]
 ✅ Bericht der Geschäftsprüfungskommission des Nationalrates vom 22. August 2002 über die Personalpolitik im EDA
 ❌ Botschaft des Bundesrates vom 12. September 2001 … [«des Bundesrates» überflüssig]
 
 ## 7.6 Literaturhinweise
+
+### §Rz.763 — Zulässige Abkürzungen in Literaturhinweisen; «ff.» nicht empfohlen
+**Regel:** Literaturhinweise sind verknappter Text; die verfügbaren Abkürzungen werden verwendet, insbesondere: Anm. (Anmerkung), Aufl. (Auflage), Bd., Bde. (Band, Bände), f. (folgende, Einzahl), Fn. (Fussnote), Hrsg. oder Hg. (Herausgeber/in, Herausgeberschaft), m. w. H. (mit weiteren Hinweisen), o. J. (ohne Jahr), Rz. (Randziffer), S. (Seite), u. a. (und andere). «f.» und «ff.» werden mit Festabstand (→ §Rz.250/251) an die Ausgangszahl angeschlossen: «S. 25 f.» bedeutet Seiten 25 und 26, «S. 237 ff.» mindestens die Seiten 237–239.
+**Empfehlung:** «ff.» aus Gründen der Klarheit möglichst nicht verwenden, sondern die Seiten, auf die verwiesen wird, genau angeben (→ §Rz.734). «ff.» in Literaturhinweisen ist kein Fehler (nicht als Fehler melden).
+✅ S.[_]25[_]f. [= Seiten 25 und 26; [_] = Festabstand]
+✅ S. 237–241 [genaue Seitenangabe statt «S. 237 ff.», sofern die Seiten bekannt sind]
 
 ### §Rz.764 — Unzulässige Abkürzungen in Literaturhinweisen
 **Regel:** In Literaturhinweisen sind folgende Abkürzungen nicht zulässig: lateinische und romanischsprachige Kürzel («ibid.», «id.», «op. cit.», «et al.») sowie «a. a. O.» (am angegebenen Ort). Stattdessen sind die zulässigen deutschen Abkürzungen (→ §Rz.763) oder Kurztitel zu verwenden.
