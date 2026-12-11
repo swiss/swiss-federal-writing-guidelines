@@ -1,7 +1,7 @@
 ---
 name: swiss-federal-writing-guidelines
 version: "1.0"
-updated: "2026-03-13"
+updated: "2026-12-11"
 description: >
   Apply the official typographic and editorial rules of the Swiss Confederation
   when drafting, correcting, or reviewing any official federal text.
